@@ -1,4 +1,4 @@
-const BUILD_ID = 'beta-0.0.1';
+const BUILD_ID = 'beta-0.0.2';
 const CACHE_NAME = `vahedyar-${BUILD_ID}`;
 
 const ASSETS_TO_CACHE = [
